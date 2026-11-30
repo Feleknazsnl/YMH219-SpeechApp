@@ -11,3 +11,5 @@ YMH219 Nesne Tabanlı Programlama dersi kapsamında geliştirilen; C# ve Windows
 1. Depoyu bilgisayarına klonla:
 ```bash
 git clone [https://github.com/Feleknazsnl/YMH219-SpeechApp.git](https://github.com/Feleknazsnl/YMH219-SpeechApp.git)
+![Uygulama Sesli Okuma](1.png)
+![Uygulama Konuşma Tanıma Durumu](2.png)
