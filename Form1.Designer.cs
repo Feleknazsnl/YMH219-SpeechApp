@@ -1,4 +1,4 @@
-ï»¿namespace YMH219_SpeechApp
+namespace YMH219_SpeechApp
 {
     partial class Form1
     {
@@ -44,8 +44,7 @@
             label1.Name = "label1";
             label1.Size = new Size(80, 15);
             label1.TabIndex = 0;
-            label1.Text = "Durum : HazÄ±r";
-            label1.Click += label1_Click;
+            label1.Text = "Durum : Hazýr";
             // 
             // richTextBox1
             // 
@@ -61,7 +60,7 @@
             button1.Name = "button1";
             button1.Size = new Size(75, 23);
             button1.TabIndex = 2;
-            button1.Text = "BaÅŸlat";
+            button1.Text = "Baþlat";
             button1.UseVisualStyleBackColor = true;
             // 
             // button2
